@@ -201,7 +201,7 @@ const EN = {
   "El sistema que reemplaza al software anterior del laboratorio, desde la consulta del cliente hasta el informe firmado. Soy el único desarrollador: relevamiento, arquitectura, desarrollo y pruebas.": "The system that replaces the laboratory's previous software, from the client's inquiry to the signed report. I am the sole developer: requirements, architecture, development and testing.",
   "Técnico en Desarrollo de Software": "Associate Degree in Software Development",
   "Egresado · 2024 — 2026": "Graduated · 2024 — 2026",
-  "Avanzado": "Advanced",
+  "B1 avanzado (B1+)": "Upper B1 (B1+)",
   "Desarrollador .NET": ".NET Developer",
   "Desarrollador Python": "Python Developer",
   "AI Engineer · Desarrollador Full Stack": "AI Engineer · Full Stack Developer",
