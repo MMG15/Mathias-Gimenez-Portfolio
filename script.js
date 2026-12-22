@@ -211,8 +211,8 @@ const metaDescription = document.querySelector('meta[name="description"]');
 const META = {
   es: { title: document.title, description: metaDescription.content },
   en: {
-    title: 'Mathias Giménez | Portfolio',
-    description: 'Mathias Giménez — AI Engineer and Full Stack Developer. LLM applications (Python, FastAPI, Claude) and systems in C#/.NET, React and Node.js.',
+    title: 'Mathias Misael Gimenez | Portfolio',
+    description: 'Mathias Misael Gimenez — AI Engineer and Full Stack Developer. LLM applications (Python, FastAPI, Claude) and systems in C#/.NET, React and Node.js.',
   },
 };
 

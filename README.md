@@ -1,4 +1,4 @@
-# Mathias Giménez | Portafolio Profesional
+# Mathias Misael Gimenez | Portafolio Profesional
 
 Bienvenido a mi portafolio como AI Engineer y Desarrollador Full Stack. Este sitio fue creado para mostrar mis proyectos, habilidades técnicas y enfoque profesional en el desarrollo de soluciones digitales.
 

@@ -1636,3 +1636,16 @@ img.li-avatar {
 .cover-miapp {
   background: linear-gradient(135deg, #1b1533, #3c2a78);
 }
+
+/* Nombre completo: una línea en computadora, dos en celular */
+header h1 {
+  line-height: 1.2;
+}
+
+@media (min-width: 860px) {
+  header h1 {
+    width: max-content;
+    margin-left: 50%;
+    translate: -50% 0; /* no usa transform: lo pisa la animación de entrada */
+  }
+}
