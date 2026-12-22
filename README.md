@@ -1,13 +1,13 @@
 # Mathias Giménez | Portafolio Profesional
 
-Bienvenido a mi portafolio como Desarrollador de Software y Analista de Datos. Este sitio fue creado para mostrar mis proyectos, habilidades técnicas y enfoque profesional en el desarrollo de soluciones digitales.
+Bienvenido a mi portafolio como AI Engineer y Desarrollador Full Stack. Este sitio fue creado para mostrar mis proyectos, habilidades técnicas y enfoque profesional en el desarrollo de soluciones digitales.
 
 ## 🚀 ¿Qué vas a encontrar?
 
 - Presentación personal y línea de tiempo de experiencia laboral
 - Proyectos destacados con enlaces activos
 - Habilidades técnicas agrupadas por categoría
-- CV descargable en PDF
+- CV descargable en PDF, en español e inglés
 - Modo oscuro / claro
 - Información de contacto
 
@@ -26,7 +26,7 @@ Accedé a la versión online del portafolio:
 ## 📫 Contacto
 
 - Email: [mathias.mgn@gmail.com](mailto:mathias.mgn@gmail.com)  
-- LinkedIn: [linkedin.com/in/mathiasgimenez](https://www.linkedin.com/in/mathiasgimenez)
+- LinkedIn: [linkedin.com/in/mathias-misael-gimenez](https://www.linkedin.com/in/mathias-misael-gimenez)
 
 ---
 

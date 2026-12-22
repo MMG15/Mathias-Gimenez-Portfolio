@@ -1594,3 +1594,45 @@ main > .stats + section h2 {
     animation-direction: reverse !important;
   }
 }
+
+/* Foto de perfil y portadas de proyectos nuevos */
+.header-avatar {
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 1.1em;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 28px rgba(0, 170, 255, 0.35);
+}
+
+img.li-avatar {
+  object-fit: cover;
+}
+
+.cover-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-text span {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 2em;
+  color: white;
+  transition: transform 0.5s ease;
+}
+
+.cover-text b {
+  color: #5cc8ff;
+}
+
+.cover-fuel {
+  background: linear-gradient(135deg, #10222b, #17405a);
+}
+
+.cover-miapp {
+  background: linear-gradient(135deg, #1b1533, #3c2a78);
+}

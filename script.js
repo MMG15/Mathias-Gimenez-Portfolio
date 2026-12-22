@@ -79,28 +79,14 @@ const EN = {
   // Encabezado
   'Hola, soy': "Hi, I'm",
   'Bajar': 'Scroll down',
-  'Combino relevamiento funcional, documentación técnica y análisis de datos para traducir necesidades de negocio en requerimientos claros e implementaciones trazables.':
-    'I combine requirements gathering, technical documentation and data analysis to turn business needs into clear requirements and traceable implementations.',
-  'Análisis Funcional': 'Functional Analysis',
   'Ver proyectos': 'View projects',
   'Descargar CV': 'Download CV',
 
   // Números destacados
   'Años de experiencia': 'Years of experience',
-  'Herramientas': 'Tools',
-  'Empresas IT': 'IT companies',
 
-  // Sobre mí
-  'Técnico en Desarrollo de Software con experiencia en desarrollo full stack, análisis funcional, soluciones orientadas a datos y gestión de automatizaciones de procesos mediadas por IA. Actualmente desarrollo SAL, el nuevo sistema de seguimiento de análisis del Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo), con .NET, React y PostgreSQL. Combino mi perfil técnico con habilidades de relevamiento y comunicación con usuarios clave, lo que me permite traducir necesidades de negocio en requerimientos claros, implementaciones trazables y procesos automatizados.':
-    'Software Development Technician with experience in full stack development, functional analysis, data-driven solutions and AI-driven process automation management. I am currently building SAL, the new analysis tracking system for the Dr. Alberto Graffigna Quality Control Laboratory (UCCuyo), with .NET, React and PostgreSQL. I combine my technical background with requirements gathering and strong communication with key users, which lets me turn business needs into clear requirements, traceable implementations and automated processes.',
-  'Relevamiento funcional y documentación de casos de uso': 'Requirements gathering and use case documentation',
-  'Análisis de datos e integración de sistemas con SQL, Python y Power BI': 'Data analysis and systems integration with SQL, Python and Power BI',
-  'Comunicación con usuarios clave y trazabilidad de proyectos': 'Communication with key users and project traceability',
-  'Gestión de automatizaciones de procesos mediadas por IA': 'AI-driven process automation management',
 
   // Experiencia
-  'Enero 2025 — Diciembre 2025': 'January 2025 — December 2025',
-  'Enero 2026 — Presente': 'January 2026 — Present',
   'Desarrollador Full Stack': 'Full Stack Developer',
   'Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo) · San Juan — Proyecto: SAL, Sistema de Seguimiento de Análisis de Laboratorio':
     'Dr. Alberto Graffigna Quality Control Laboratory (UCCuyo) · San Juan — Project: SAL, Laboratory Analysis Tracking System',
@@ -118,51 +104,20 @@ const EN = {
     'Developed a client portal where customers track their samples and download approved reports.',
   'Relevé requerimientos con el personal del laboratorio y documenté requisitos, casos de uso y la matriz de permisos por rol.':
     'Gathered requirements with laboratory staff and documented requirements, use cases and the role permission matrix.',
-  'Enero 2024 — Enero 2025': 'January 2024 — January 2025',
-  'Desarrollador de Software – Analista Funcional': 'Software Developer – Functional Analyst',
-  'Disei SRL · San Juan — Proyecto: Modernización del Sistema de Gestión de Laboratorios Graffigna':
-    'Disei SRL · San Juan — Project: Modernization of the Laboratorios Graffigna Management System',
-  'Participé en el relevamiento funcional y análisis de requerimientos para la actualización del sistema de monitoreo y gestión de laboratorios.':
-    'Took part in requirements gathering and analysis for the upgrade of the laboratory monitoring and management system.',
-  'Colaboré en el diseño y documentación de casos de uso orientados a los procesos internos del laboratorio.':
-    "Helped design and document use cases for the laboratory's internal processes.",
-  'Integré herramientas de análisis de datos (SQL, Power BI) para la gestión de información de centros de costo del laboratorio.':
-    "Integrated data analysis tools (SQL, Power BI) to manage the laboratory's cost center information.",
-  'Validé prototipos y módulos del sistema, garantizando su alineación con los requerimientos funcionales relevados.':
-    'Validated system prototypes and modules, making sure they matched the gathered functional requirements.',
-  'Documenté reuniones, actas y requerimientos en Active Collab, asegurando la trazabilidad del proyecto.':
-    'Documented meetings, minutes and requirements in Active Collab, ensuring project traceability.',
-  'Asistí en la definición de criterios de aceptación para nuevos módulos del sistema.':
-    'Assisted in defining acceptance criteria for new system modules.',
-  'Realicé relevamientos funcionales con usuarios clave para identificar necesidades del sistema.':
-    'Gathered functional requirements with key users to identify system needs.',
-  'Analicé procesos de centros de costos, mejorando la organización y trazabilidad de la información.':
-    'Analyzed cost center processes, improving the organization and traceability of information.',
-  'Participé en la creación de casos de uso para la validación de comportamientos del sistema.':
-    'Took part in creating use cases to validate system behavior.',
-  'Formé parte del Proyecto de Actualización del Sistema de Monitoreo de Disei: análisis funcional y validación de requerimientos.':
-    "Worked on the upgrade project for Disei's Monitoring System: functional analysis and requirements validation.",
-  'Documentación funcional': 'Functional Documentation',
 
   // Habilidades
   'Lenguajes': 'Programming languages',
   'Datos & BI': 'Data & BI',
   'Desarrollo web & backend': 'Web & backend development',
   'Bases de datos': 'Databases',
-  'Gestión & Documentación': 'Management & Documentation',
   'Pruebas de software': 'Software Testing',
   'Inteligencia Artificial': 'Artificial Intelligence',
-  'IA generativa': 'Generative AI',
   'Agentes de IA': 'AI Agents',
-  'Desarrollo asistido por IA': 'AI-assisted development',
-  'Automatización de procesos con IA': 'AI process automation',
 
   // Proyectos
   'Proyectos destacados': 'Featured projects',
   'Proyecto actual': 'Current project',
   'Sistema de Gestión — Laboratorios Graffigna': 'Management System — Laboratorios Graffigna',
-  'Mi proyecto de trabajo actual: modernización del sistema de seguimiento de análisis del laboratorio. Participo en el relevamiento funcional, la validación de módulos y el desarrollo.':
-    "My current work project: modernizing the laboratory's analysis tracking system. I take part in requirements gathering, module validation and development.",
   'App para empresa de transporte: trazabilidad de viajes de camiones y control del consumo de combustible por viaje, con reportes en Excel.':
     'App for a transport company: truck trip traceability and per-trip fuel consumption control, with Excel reports.',
   'App web instalable (PWA) para repartir gastos entre amigos. "Cuentas claras conservan amistades."':
@@ -180,7 +135,6 @@ const EN = {
 
   // Formación
   'Educación': 'Academic background',
-  'Tecnicatura en Desarrollo de Software': 'Associate Degree in Software Development',
   'Cursos y certificaciones': 'Courses & certifications',
   'Inteligencia Artificial · Anthropic Academy': 'Artificial Intelligence · Anthropic Academy',
   'Desarrollo de software con Claude Code': 'Software development with Claude Code',
@@ -199,11 +153,58 @@ const EN = {
   'Disponible para nuevos desafíos profesionales': 'Available for new professional opportunities',
   'Analista Funcional': 'Functional Analyst',
   'Full Stack Semi Senior': 'Mid-level Full Stack Developer',
-  'Consultor BI': 'BI Consultant',
   'Remoto · Híbrido · Disponibilidad para relocalización': 'Remote · Hybrid · Open to relocation',
-  'AI Engineer · Desarrollador de Software · Analista Funcional': 'AI Engineer · Software Developer · Functional Analyst',
   'Conectar en LinkedIn': 'Connect on LinkedIn',
   'Conectemos': "Let's connect",
+
+  // Perfil de IA y full stack (diciembre 2026)
+  "Construyo software de punta a punta: hablo con el cliente, diseño la arquitectura, desarrollo y pruebo. Uso la IA donde resuelve un problema real, con reglas y personas que controlan lo que hace.": "I build software end to end: I talk to the client, design the architecture, write the code and test it. I use AI where it solves a real problem, with rules and people in control of what it does.",
+  "Reportes en SQL y Power BI": "SQL and Power BI reports",
+  "Empresas": "Companies",
+  "Técnico en Desarrollo de Software, recibido en la Universidad Católica de Cuyo, con más de 3 años construyendo software entre trabajo freelance y empleos. Hoy desarrollo un sistema de IA que lee tickets de combustible para una flota de unos 60 camiones, y soy el único desarrollador de SAL, el nuevo sistema de seguimiento de análisis del Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo). Vengo del análisis funcional y el testing, así que empiezo por entender el problema y termino con pruebas que lo demuestran.": "Software Development Technician, graduated from Universidad Católica de Cuyo, with 3+ years building software across freelance work and employment. I am currently building an AI system that reads fuel tickets for a fleet of about 60 trucks, and I am the sole developer of SAL, the new analysis tracking system for the Dr. Alberto Graffigna Quality Control Laboratory (UCCuyo). I come from functional analysis and testing, so I start by understanding the problem and finish with tests that prove it is solved.",
+  "Aplicaciones con LLMs: extracción de datos, validación y revisión humana": "LLM applications: data extraction, validation and human review",
+  "Desarrollo full stack con C#/.NET, Python, React y bases SQL": "Full stack development with C#/.NET, Python, React and SQL databases",
+  "Relevamiento con el cliente, casos de uso y criterios de aceptación": "Requirements with the client, use cases and acceptance criteria",
+  "Tests automatizados, Docker y CI con GitHub Actions": "Automated tests, Docker and CI with GitHub Actions",
+  "Octubre 2026 — Presente": "October 2026 — Present",
+  "Desarrollo, en solitario, un sistema de IA que elimina la carga manual de tickets de combustible de una flota de unos 60 camiones.": "Building, on my own, an AI system that removes manual entry of fuel tickets for a fleet of about 60 trucks.",
+  "OCR y Claude con visión convierten la foto del ticket en datos estructurados, que se validan con Pydantic antes de guardarse.": "OCR and Claude vision turn each ticket photo into structured data, validated with Pydantic before it is saved.",
+  "El sistema calcula el consumo por camión, avisa cuando supera lo normal de la ruta y compara cada ticket con el GPS.": "The system computes consumption per truck, warns when it exceeds the normal level for the route and checks each ticket against the GPS.",
+  "Julio 2025 — Enero 2026": "July 2025 — January 2026",
+  "Desarrollador de Software – Datos y QA": "Software Developer – Data & QA",
+  "Armé más de 40 reportes en SQL y Power BI para seguir los materiales en obra, que la gerencia usa a diario.": "Built 40+ SQL and Power BI reports to track on-site materials, used daily by management.",
+  "Validé unos 50 reportes de proyecto y definí criterios de aceptación para los módulos nuevos.": "Validated about 50 project reports and defined acceptance criteria for new modules.",
+  "Documenté reuniones y requerimientos en Active Collab.": "Documented meetings and requirements in Active Collab.",
+  "Junio 2025 — Agosto 2025": "June 2025 — August 2025",
+  "Desarrollador de Software – QA y automatización": "Software Developer – QA & Test Automation",
+  "EDUGE · Plataforma escolar de la provincia de San Juan": "EDUGE · San Juan provincial school platform",
+  "Me encargué de todas las pruebas de un sistema con unas 100 escuelas y unos 20.000 usuarios.": "Owned all testing of a system with about 100 schools and about 20,000 users.",
+  "Hice pruebas funcionales y automatizadas, y validé los datos antes de cada pase a producción.": "Ran functional and automated tests, and validated the data before every production release.",
+  "Octubre 2024 — Diciembre 2025": "October 2024 — December 2025",
+  "Desarrollador de Software – Analista Funcional": "Software Developer – Functional Analyst",
+  "Diseñé la arquitectura y los métodos principales de una aplicación de gestión de costos para una constructora.": "Designed the architecture and core methods of a cost management application for a construction company.",
+  "Relevé requerimientos con usuarios clave y escribí los casos de uso para validar el sistema.": "Gathered requirements with key users and wrote the use cases to validate the system.",
+  "Participé en la actualización del sistema de monitoreo de DISEI.": "Took part in the upgrade of DISEI's monitoring system.",
+  "Casos de uso": "Use cases",
+  "Desarrollador de Software Freelance": "Freelance Software Developer",
+  "Pequeños negocios y particulares · San Juan": "Small businesses and individuals · San Juan",
+  "Desarrollé proyectos a medida: relevamiento con cada cliente, desarrollo, entrega y soporte.": "Delivered custom projects: requirements with each client, development, delivery and support.",
+  "Desarrollo web": "Web development",
+  "Soporte": "Support",
+  "Febrero 2026 — Presente": "February 2026 — Present",
+  "Visión y OCR": "Vision & OCR",
+  "Salidas estructuradas": "Structured outputs",
+  "Testing, DevOps & Documentación": "Testing, DevOps & Documentation",
+  "Agente de IA para un laboratorio: lee mensajes de clientes y pide acciones, y una persona aprueba las importantes. Las reglas viven en el servidor, no en el prompt. Datos ficticios.": "AI agent for a laboratory: it reads client messages and requests actions, and a person approves the important ones. The rules live on the server, not in the prompt. Fictional data.",
+  "De la foto de un ticket de combustible a datos validados, con alertas de consumo y revisión humana para las lecturas dudosas. Datos sintéticos.": "From a photo of a fuel ticket to validated data, with consumption alerts and human review for doubtful reads. Synthetic data.",
+  "E-commerce y servicio de pagos: dos microservicios con Clean Architecture, pagos que no se duplican y 40 tests automatizados.": "E-commerce and payment service: two microservices with Clean Architecture, payments that never run twice and 40 automated tests.",
+  "El sistema que reemplaza al software anterior del laboratorio, desde la consulta del cliente hasta el informe firmado. Soy el único desarrollador: relevamiento, arquitectura, desarrollo y pruebas.": "The system that replaces the laboratory's previous software, from the client's inquiry to the signed report. I am the sole developer: requirements, architecture, development and testing.",
+  "Técnico en Desarrollo de Software": "Associate Degree in Software Development",
+  "Egresado · 2024 — 2026": "Graduated · 2024 — 2026",
+  "Avanzado": "Advanced",
+  "Desarrollador .NET": ".NET Developer",
+  "Desarrollador Python": "Python Developer",
+  "AI Engineer · Desarrollador Full Stack": "AI Engineer · Full Stack Developer",
 };
 
 const metaDescription = document.querySelector('meta[name="description"]');
@@ -211,7 +212,7 @@ const META = {
   es: { title: document.title, description: metaDescription.content },
   en: {
     title: 'Mathias Giménez | Portfolio',
-    description: 'Mathias Giménez — Software Development Technician and Functional Analyst. Requirements gathering, technical documentation and data analysis with Python, SQL and Power BI.',
+    description: 'Mathias Giménez — AI Engineer and Full Stack Developer. LLM applications (Python, FastAPI, Claude) and systems in C#/.NET, React and Node.js.',
   },
 };
 
@@ -245,6 +246,7 @@ function applyLang(lang) {
   root.setAttribute('lang', lang);
   langToggle.textContent = en ? 'ES' : 'EN';
   langToggle.setAttribute('aria-label', en ? 'Cambiar a español' : 'Switch to English');
+  document.getElementById('cvLink').href = en ? 'assets/CV_Mathias_Gimenez_EN.pdf' : 'assets/CV_Mathias_Gimenez.pdf';
   document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
 }
 
@@ -272,8 +274,8 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 
 // Rol que se escribe y se borra solo, en el idioma elegido
 const ROLES = {
-  es: ['Desarrollador de Software', 'AI Engineer', 'Analista Funcional', 'Analista de Datos'],
-  en: ['Software Developer', 'AI Engineer', 'Functional Analyst', 'Data Analyst'],
+  es: ['AI Engineer', 'Desarrollador Full Stack', 'Desarrollador Python', 'Desarrollador .NET'],
+  en: ['AI Engineer', 'Full Stack Developer', 'Python Developer', '.NET Developer'],
 };
 const typedRole = document.getElementById('typedRole');
 let typingTimer;

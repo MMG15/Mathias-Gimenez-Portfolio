@@ -4,9 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mathias Giménez | Portafolio</title>
-  <meta name="description" content="Mathias Giménez — Técnico en Desarrollo de Software y Analista Funcional. Relevamiento funcional, documentación técnica y análisis de datos con Python, SQL y Power BI.">
+  <meta name="description" content="Mathias Giménez — AI Engineer y desarrollador Full Stack. Aplicaciones con LLMs (Python, FastAPI, Claude) y sistemas en C#/.NET, React y Node.js.">
+  <meta property="og:title" content="Mathias Giménez | AI Engineer · Full Stack">
+  <meta property="og:description" content="Mathias Giménez — AI Engineer y desarrollador Full Stack. Aplicaciones con LLMs (Python, FastAPI, Claude) y sistemas en C#/.NET, React y Node.js.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mmg15.github.io/Mathias-Gimenez-Portfolio/">
+  <meta property="og:image" content="https://mmg15.github.io/Mathias-Gimenez-Portfolio/assets/avatar.webp">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261107k">
+  <link rel="stylesheet" href="style.css?v=20261222a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
@@ -45,15 +50,16 @@
       <span class="header-grid"></span>
     </div>
     <div class="header-content">
+      <img class="header-avatar" src="assets/avatar.webp" alt="Mathias Giménez" width="112" height="112">
       <p class="header-greeting">Hola, soy</p>
       <h1>Mathias Giménez</h1>
-      <p class="header-role"><span id="typedRole">Desarrollador de Software</span><span class="caret" aria-hidden="true"></span></p>
-      <p class="header-tagline">Combino relevamiento funcional, documentación técnica y análisis de datos para traducir necesidades de negocio en requerimientos claros e implementaciones trazables.</p>
+      <p class="header-role"><span id="typedRole">AI Engineer</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="header-tagline">Construyo software de punta a punta: hablo con el cliente, diseño la arquitectura, desarrollo y pruebo. Uso la IA donde resuelve un problema real, con reglas y personas que controlan lo que hace.</p>
 
       <div class="header-pills">
-        <span class="pill">Análisis Funcional</span>
-        <span class="pill">Python &amp; SQL</span>
-        <span class="pill">Power BI</span>
+        <span class="pill">Python &amp; LLMs</span>
+        <span class="pill">C# / .NET</span>
+        <span class="pill">React &amp; Node.js</span>
       </div>
 
       <div class="header-cta">
@@ -61,7 +67,7 @@
           Ver proyectos
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12,5 19,12 12,19"></polyline></svg>
         </a>
-        <a href="assets/CV_Mathias_Gimenez.pdf" class="btn btn-secondary" download>
+        <a href="assets/CV_Mathias_Gimenez.pdf" class="btn btn-secondary" id="cvLink" download>
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7,10 12,15 17,10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
           Descargar CV
         </a>
@@ -74,7 +80,7 @@
 
       <div class="header-socials">
         <a href="mailto:mathias.mgn@gmail.com" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
-        <a href="https://www.linkedin.com/in/mathias-gim%C3%A9nez/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        <a href="https://www.linkedin.com/in/mathias-misael-gimenez/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
         <a href="https://github.com/MMG15" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
       </div>
     </div>
@@ -83,31 +89,31 @@
 
   <main>
     <div class="stats reveal">
-      <div class="stat"><span class="stat-num" data-count="2" data-suffix="+">2+</span><span class="stat-label">Años de experiencia</span></div>
-      <div class="stat"><span class="stat-num" data-count="7">7</span><span class="stat-label">Proyectos</span></div>
-      <div class="stat"><span class="stat-num" data-count="30" data-suffix="+">30+</span><span class="stat-label">Herramientas</span></div>
-      <div class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-label">Empresas IT</span></div>
+      <div class="stat"><span class="stat-num" data-count="3" data-suffix="+">3+</span><span class="stat-label">Años de experiencia</span></div>
+      <div class="stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">Proyectos</span></div>
+      <div class="stat"><span class="stat-num" data-count="40" data-suffix="+">40+</span><span class="stat-label">Reportes en SQL y Power BI</span></div>
+      <div class="stat"><span class="stat-num" data-count="4">4</span><span class="stat-label">Empresas</span></div>
     </div>
 
     <section id="sobre-mi" class="reveal">
       <h2>Sobre mí</h2>
-      <p>Técnico en Desarrollo de Software con experiencia en desarrollo full stack, análisis funcional, soluciones orientadas a datos y gestión de automatizaciones de procesos mediadas por IA. Actualmente desarrollo SAL, el nuevo sistema de seguimiento de análisis del Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo), con .NET, React y PostgreSQL. Combino mi perfil técnico con habilidades de relevamiento y comunicación con usuarios clave, lo que me permite traducir necesidades de negocio en requerimientos claros, implementaciones trazables y procesos automatizados.</p>
+      <p>Técnico en Desarrollo de Software, recibido en la Universidad Católica de Cuyo, con más de 3 años construyendo software entre trabajo freelance y empleos. Hoy desarrollo un sistema de IA que lee tickets de combustible para una flota de unos 60 camiones, y soy el único desarrollador de SAL, el nuevo sistema de seguimiento de análisis del Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo). Vengo del análisis funcional y el testing, así que empiezo por entender el problema y termino con pruebas que lo demuestran.</p>
       <div class="highlights">
         <div class="highlight-card">
           <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
-          <p>Relevamiento funcional y documentación de casos de uso</p>
+          <p>Aplicaciones con LLMs: extracción de datos, validación y revisión humana</p>
         </div>
         <div class="highlight-card">
           <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-          <p>Análisis de datos e integración de sistemas con SQL, Python y Power BI</p>
+          <p>Desarrollo full stack con C#/.NET, Python, React y bases SQL</p>
         </div>
         <div class="highlight-card">
           <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-          <p>Comunicación con usuarios clave y trazabilidad de proyectos</p>
+          <p>Relevamiento con el cliente, casos de uso y criterios de aceptación</p>
         </div>
         <div class="highlight-card">
           <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg>
-          <p>Gestión de automatizaciones de procesos mediadas por IA</p>
+          <p>Tests automatizados, Docker y CI con GitHub Actions</p>
         </div>
       </div>
     </section>
@@ -116,7 +122,22 @@
       <h2>Experiencia</h2>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-date">Enero 2026 — Presente</div>
+          <div class="timeline-date">Octubre 2026 — Presente</div>
+          <div class="timeline-content">
+            <h3>AI Engineer (Freelance)</h3>
+            <span class="timeline-company">Transportes Hidalgo · San Juan</span>
+            <ul>
+              <li>Desarrollo, en solitario, un sistema de IA que elimina la carga manual de tickets de combustible de una flota de unos 60 camiones.</li>
+              <li>OCR y Claude con visión convierten la foto del ticket en datos estructurados, que se validan con Pydantic antes de guardarse.</li>
+              <li>El sistema calcula el consumo por camión, avisa cuando supera lo normal de la ruta y compara cada ticket con el GPS.</li>
+            </ul>
+            <div class="project-tags timeline-tags">
+              <span>Python</span><span>FastAPI</span><span>Claude API</span><span>LangChain</span><span>Pydantic</span><span>Celery</span><span>PostgreSQL</span><span>pytest</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">Febrero 2026 — Presente</div>
           <div class="timeline-content">
             <h3>Desarrollador Full Stack</h3>
             <span class="timeline-company">Laboratorio de Control de Calidad Dr. Alberto Graffigna (UCCuyo) · San Juan — Proyecto: SAL, Sistema de Seguimiento de Análisis de Laboratorio</span>
@@ -135,36 +156,59 @@
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-date">Enero 2025 — Diciembre 2025</div>
+          <div class="timeline-date">Julio 2025 — Enero 2026</div>
           <div class="timeline-content">
-            <h3>Desarrollador de Software – Analista Funcional</h3>
-            <span class="timeline-company">Disei SRL · San Juan — Proyecto: Modernización del Sistema de Gestión de Laboratorios Graffigna</span>
+            <h3>Desarrollador de Software – Datos y QA</h3>
+            <span class="timeline-company">DISEI SRL · San Juan</span>
             <ul>
-              <li>Participé en el relevamiento funcional y análisis de requerimientos para la actualización del sistema de monitoreo y gestión de laboratorios.</li>
-              <li>Colaboré en el diseño y documentación de casos de uso orientados a los procesos internos del laboratorio.</li>
-              <li>Integré herramientas de análisis de datos (SQL, Power BI) para la gestión de información de centros de costo del laboratorio.</li>
-              <li>Validé prototipos y módulos del sistema, garantizando su alineación con los requerimientos funcionales relevados.</li>
-              <li>Documenté reuniones, actas y requerimientos en Active Collab, asegurando la trazabilidad del proyecto.</li>
-              <li>Asistí en la definición de criterios de aceptación para nuevos módulos del sistema.</li>
+              <li>Armé más de 40 reportes en SQL y Power BI para seguir los materiales en obra, que la gerencia usa a diario.</li>
+              <li>Validé unos 50 reportes de proyecto y definí criterios de aceptación para los módulos nuevos.</li>
+              <li>Documenté reuniones y requerimientos en Active Collab.</li>
             </ul>
             <div class="project-tags timeline-tags">
-              <span>Python</span><span>SQL</span><span>Power BI</span><span>Active Collab</span><span>Git</span>
+              <span>SQL</span><span>Power BI</span><span>Google Sheets</span><span>Active Collab</span>
             </div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-date">Enero 2024 — Enero 2025</div>
+          <div class="timeline-date">Junio 2025 — Agosto 2025</div>
+          <div class="timeline-content">
+            <h3>Desarrollador de Software – QA y automatización</h3>
+            <span class="timeline-company">EDUGE · Plataforma escolar de la provincia de San Juan</span>
+            <ul>
+              <li>Me encargué de todas las pruebas de un sistema con unas 100 escuelas y unos 20.000 usuarios.</li>
+              <li>Hice pruebas funcionales y automatizadas, y validé los datos antes de cada pase a producción.</li>
+            </ul>
+            <div class="project-tags timeline-tags">
+              <span>C#</span><span>.NET</span><span>React</span><span>SQL</span><span>Testing</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">Octubre 2024 — Diciembre 2025</div>
           <div class="timeline-content">
             <h3>Desarrollador de Software – Analista Funcional</h3>
             <span class="timeline-company">WES IT · San Juan</span>
             <ul>
-              <li>Realicé relevamientos funcionales con usuarios clave para identificar necesidades del sistema.</li>
-              <li>Analicé procesos de centros de costos, mejorando la organización y trazabilidad de la información.</li>
-              <li>Participé en la creación de casos de uso para la validación de comportamientos del sistema.</li>
-              <li>Formé parte del Proyecto de Actualización del Sistema de Monitoreo de Disei: análisis funcional y validación de requerimientos.</li>
+              <li>Diseñé la arquitectura y los métodos principales de una aplicación de gestión de costos para una constructora.</li>
+              <li>Relevé requerimientos con usuarios clave y escribí los casos de uso para validar el sistema.</li>
+              <li>Participé en la actualización del sistema de monitoreo de DISEI.</li>
             </ul>
             <div class="project-tags timeline-tags">
-              <span>SQL</span><span>Documentación funcional</span><span>Process Mapping</span><span>Use Case Design</span>
+              <span>Node.js</span><span>SQL</span><span>Casos de uso</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2023 — 2024</div>
+          <div class="timeline-content">
+            <h3>Desarrollador de Software Freelance</h3>
+            <span class="timeline-company">Pequeños negocios y particulares · San Juan</span>
+            <ul>
+              <li>Desarrollé proyectos a medida: relevamiento con cada cliente, desarrollo, entrega y soporte.</li>
+            </ul>
+            <div class="project-tags timeline-tags">
+              <span>Desarrollo web</span><span>Soporte</span>
             </div>
           </div>
         </div>
@@ -175,6 +219,12 @@
       <h2>Habilidades</h2>
       <div class="skills-groups">
         <div class="skills-group">
+          <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg> Inteligencia Artificial</h3>
+          <div class="tag-list">
+            <span>Claude API</span><span>LangChain</span><span>Visión y OCR</span><span>Salidas estructuradas</span><span>Evals</span><span>Agentes de IA</span><span>MCP</span><span>Prompt Engineering</span><span>Claude Code</span>
+          </div>
+        </div>
+        <div class="skills-group">
           <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"></polyline><polyline points="8,6 2,12 8,18"></polyline></svg> Lenguajes</h3>
           <div class="tag-list">
             <span>Python</span><span>C#</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>HTML</span><span>CSS</span><span>Lua</span>
@@ -183,7 +233,7 @@
         <div class="skills-group">
           <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg> Desarrollo web &amp; backend</h3>
           <div class="tag-list">
-            <span>FastAPI</span><span>Flask</span><span>.NET</span><span>Node.js</span><span>Express</span><span>React</span><span>React Native</span><span>PWA</span><span>Clean Architecture</span>
+            <span>FastAPI</span><span>ASP.NET Core</span><span>Celery</span><span>Flask</span><span>.NET</span><span>Node.js</span><span>Express</span><span>React</span><span>React Native</span><span>PWA</span><span>Clean Architecture</span>
           </div>
         </div>
         <div class="skills-group">
@@ -199,15 +249,9 @@
           </div>
         </div>
         <div class="skills-group">
-          <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg> Gestión &amp; Documentación</h3>
+          <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg> Testing, DevOps &amp; Documentación</h3>
           <div class="tag-list">
-            <span>Requirements Gathering</span><span>Functional Documentation</span><span>Process Mapping</span><span>Use Case Design</span><span>Pruebas de software</span><span>Active Collab</span><span>Git</span><span>GitHub</span><span>pytest</span>
-          </div>
-        </div>
-        <div class="skills-group">
-          <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg> Inteligencia Artificial</h3>
-          <div class="tag-list">
-            <span>Claude Code</span><span>Claude</span><span>ChatGPT</span><span>Prompt Engineering</span><span>IA generativa</span><span>Agentes de IA</span><span>MCP</span><span>Desarrollo asistido por IA</span><span>Automatización de procesos con IA</span>
+            <span>Requirements Gathering</span><span>Functional Documentation</span><span>Process Mapping</span><span>Use Case Design</span><span>Pruebas de software</span><span>Active Collab</span><span>Git</span><span>GitHub</span><span>pytest</span><span>xUnit</span><span>Docker</span><span>GitHub Actions</span>
           </div>
         </div>
       </div>
@@ -224,9 +268,48 @@
           <div class="featured-media"><img src="assets/proyectos/laboratorio.webp" alt="" width="490" height="320" loading="lazy"></div>
           <span class="project-badge">Proyecto actual</span>
           <h3>Sistema de Gestión — Laboratorios Graffigna</h3>
-          <p>Mi proyecto de trabajo actual: modernización del sistema de seguimiento de análisis del laboratorio. Participo en el relevamiento funcional, la validación de módulos y el desarrollo.</p>
+          <p>El sistema que reemplaza al software anterior del laboratorio, desde la consulta del cliente hasta el informe firmado. Soy el único desarrollador: relevamiento, arquitectura, desarrollo y pruebas.</p>
           <div class="project-tags">
             <span>C#</span><span>.NET</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-cover cover-top"><img src="assets/proyectos/lab-ops.webp" alt="Mapa del sistema de Lab Ops Agent" width="1200" height="628" loading="lazy"></div>
+          <h3>Lab Ops Agent</h3>
+          <p>Agente de IA para un laboratorio: lee mensajes de clientes y pide acciones, y una persona aprueba las importantes. Las reglas viven en el servidor, no en el prompt. Datos ficticios.</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>TypeScript</span><span>Claude API</span><span>Java</span><span>Spring Boot</span><span>Angular</span><span>Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MMG15/lab-ops-agent" target="_blank" rel="noopener">Ver código
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"></polyline><polyline points="8,6 2,12 8,18"></polyline></svg>
+            </a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-cover cover-text cover-fuel" aria-hidden="true"><span>Fuel Ticket <b>AI</b></span></div>
+          <h3>Fuel Ticket AI</h3>
+          <p>De la foto de un ticket de combustible a datos validados, con alertas de consumo y revisión humana para las lecturas dudosas. Datos sintéticos.</p>
+          <div class="project-tags">
+            <span>Python</span><span>FastAPI</span><span>Claude API</span><span>Pydantic</span><span>PostgreSQL</span><span>Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MMG15/fuel-ticket-ai" target="_blank" rel="noopener">Ver código
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"></polyline><polyline points="8,6 2,12 8,18"></polyline></svg>
+            </a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-cover cover-text cover-miapp" aria-hidden="true"><span>Mi<b>App</b></span></div>
+          <h3>MiApp</h3>
+          <p>E-commerce y servicio de pagos: dos microservicios con Clean Architecture, pagos que no se duplican y 40 tests automatizados.</p>
+          <div class="project-tags">
+            <span>.NET 8</span><span>CQRS</span><span>JWT</span><span>Docker</span><span>xUnit</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/MMG15/MiApp" target="_blank" rel="noopener">Ver código
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"></polyline><polyline points="8,6 2,12 8,18"></polyline></svg>
+            </a>
           </div>
         </article>
         <article class="project">
@@ -235,11 +318,6 @@
           <p>App para empresa de transporte: trazabilidad de viajes de camiones y control del consumo de combustible por viaje, con reportes en Excel.</p>
           <div class="project-tags">
             <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>pytest</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/MMG15/Transportes-Hidalgo" target="_blank" rel="noopener">Ver código
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16,18 22,12 16,6"></polyline><polyline points="8,6 2,12 8,18"></polyline></svg>
-            </a>
           </div>
         </article>
         <article class="project">
@@ -315,8 +393,9 @@
           <div class="edu-row">
             <span class="edu-logo"><img src="assets/formacion/uccuyo.webp" alt="Universidad Católica de Cuyo" width="120" height="139" loading="lazy"></span>
             <div>
-              <p class="formacion-title">Tecnicatura en Desarrollo de Software</p>
+              <p class="formacion-title">Técnico en Desarrollo de Software</p>
               <p class="formacion-sub">Universidad Católica de Cuyo</p>
+              <p class="formacion-sub">Egresado · 2024 — 2026</p>
             </div>
           </div>
         </div>
@@ -324,7 +403,7 @@
           <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg> Idiomas</h3>
           <ul class="lang-list">
             <li><span class="lang-name">Español</span><span class="lang-level">Nativo</span></li>
-            <li><span class="lang-name">Inglés</span><span class="lang-level">B2</span></li>
+            <li><span class="lang-name">Inglés</span><span class="lang-level">Avanzado</span></li>
           </ul>
           <div class="edu-row">
             <span class="edu-logo"><img src="assets/formacion/saint-paul.svg" alt="Instituto Saint Paul" width="120" height="130" loading="lazy"></span>
@@ -362,20 +441,20 @@
       <div class="availability">
         <p class="availability-head"><span class="status-dot" aria-hidden="true"></span>Disponible para nuevos desafíos profesionales</p>
         <div class="role-chips">
-          <span>AI Engineer</span><span>Analista Funcional</span><span>Full Stack Semi Senior</span><span>Data Analyst</span><span>Consultor BI</span>
+          <span>AI Engineer</span><span>Full Stack Semi Senior</span><span>Desarrollador .NET</span><span>Desarrollador Python</span><span>Analista Funcional</span>
         </div>
         <p class="availability-mode"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>Remoto · Híbrido · Disponibilidad para relocalización</span></p>
       </div>
       <div class="linkedin-card">
         <div class="li-banner" aria-hidden="true"></div>
         <div class="li-body">
-          <div class="li-avatar" aria-hidden="true">MG</div>
+          <img class="li-avatar" src="assets/avatar.webp" alt="" width="84" height="84" loading="lazy">
           <div class="li-info">
             <p class="li-name">Mathias Giménez</p>
-            <p class="li-title">AI Engineer · Desarrollador de Software · Analista Funcional</p>
+            <p class="li-title">AI Engineer · Desarrollador Full Stack</p>
             <p class="li-location">San Juan, Argentina</p>
           </div>
-          <a href="https://www.linkedin.com/in/mathias-gim%C3%A9nez/" target="_blank" rel="noopener" class="btn btn-linkedin">
+          <a href="https://www.linkedin.com/in/mathias-misael-gimenez/" target="_blank" rel="noopener" class="btn btn-linkedin">
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> Conectar en LinkedIn
           </a>
         </div>
@@ -389,7 +468,7 @@
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
           +54 264-6271923
         </a>
-        <a href="https://www.linkedin.com/in/mathias-gim%C3%A9nez/" target="_blank" rel="noopener" class="btn btn-secondary">
+        <a href="https://www.linkedin.com/in/mathias-misael-gimenez/" target="_blank" rel="noopener" class="btn btn-secondary">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
           LinkedIn
         </a>
@@ -401,14 +480,14 @@
     </section>
   </main>
 
-  <a href="https://www.linkedin.com/in/mathias-gim%C3%A9nez/" target="_blank" rel="noopener" class="li-fab" id="liFab" aria-label="LinkedIn">
+  <a href="https://www.linkedin.com/in/mathias-misael-gimenez/" target="_blank" rel="noopener" class="li-fab" id="liFab" aria-label="LinkedIn">
     <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span class="li-fab-text">Conectemos</span>
   </a>
 
   <footer>
-    <p>© 2025 Mathias Giménez · San Juan, Argentina</p>
+    <p>© 2026 Mathias Giménez · San Juan, Argentina</p>
   </footer>
 
-  <script src="script.js?v=20261107k"></script>
+  <script src="script.js?v=20261222a"></script>
 </body>
 </html>
